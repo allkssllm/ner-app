@@ -1,0 +1,7 @@
+streamlit
+flair
+torch
+pandas
+PyPDF2
+numpy
+gdown
